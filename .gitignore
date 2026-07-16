@@ -1,0 +1,12 @@
+# Maven build output
+target/
+
+# NetBeans/Ant generated output
+build/
+dist/
+
+# NetBeans user-specific settings
+nbproject/private/
+
+# Compiled Java bytecode
+*.class
